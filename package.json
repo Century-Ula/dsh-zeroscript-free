@@ -1,0 +1,55 @@
+{
+  "name": "dsh-zeroscript-free",
+  "version": "1.0.0",
+  "description": "ZeroScript Free inside DeepSeek Harness: the vendored 60-gate Luau static auditor, 19 starter Luau modules and 17 playbook skills as native zs_* tools, with no Roblox Studio dependency.",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dsh-zeroscript-free/dsh-zeroscript-free.git"
+  },
+  "homepage": "https://github.com/dsh-zeroscript-free/dsh-zeroscript-free#readme",
+  "bugs": {
+    "url": "https://github.com/dsh-zeroscript-free/dsh-zeroscript-free/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client.js": {
+      "default": "./lib/client.js"
+    },
+    "./locale/zh-CN.json": {
+      "default": "./locale/zh-CN.json"
+    },
+    "./icon.svg": {
+      "default": "./icon.svg"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "roblox",
+    "luau",
+    "zeroscript",
+    "static-analysis",
+    "lint"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "sync-vendor": "node tools/sync-vendor.mjs"
+  }
+}

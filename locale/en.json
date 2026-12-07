@@ -1,0 +1,135 @@
+{
+  "locale": "en",
+  "plugin": {
+    "name": "ZeroScript-Free",
+    "title": "ZeroScript-Free",
+    "subtitle": "60-gate Luau static audit · 19 reusable modules · 17 teaching playbooks",
+    "sidebarLabel": "ZeroScript"
+  },
+  "panel": {
+    "title": "ZeroScript-Free",
+    "openInNewWindow": "Open in a new window",
+    "refreshStatus": "Refresh status",
+    "loading": "Loading…",
+    "status": {
+      "python": "Python",
+      "ready": "ready",
+      "notReady": "not ready",
+      "unknown": "unknown",
+      "vendor": "vendor",
+      "gates": "audit gates",
+      "modules": "modules",
+      "playbooks": "playbooks",
+      "bridgePort": "bridge port",
+      "degradedPrefix": "Degraded: "
+    },
+    "audit": {
+      "title": "Luau audit",
+      "pathLabel": "Directory to audit",
+      "pathPlaceholder": "Directory to audit, e.g. C:\\my-game\\src",
+      "submit": "Run audit",
+      "running": "Auditing…",
+      "empty": "No findings.",
+      "verdict": "Verdict",
+      "columns": {
+        "gate": "Gate",
+        "level": "Severity",
+        "where": "File:line",
+        "issue": "Issue",
+        "advice": "Advice"
+      },
+      "chips": {
+        "total": "findings",
+        "high": "high",
+        "medium": "medium",
+        "low": "low",
+        "gates": "gates",
+        "lines": "lines"
+      }
+    },
+    "modules": {
+      "title": "Luau modules",
+      "hint": "Reusable Luau module sources. Click a name to expand, use the button to copy.",
+      "copy": "Copy source",
+      "copied": "Copied",
+      "empty": "No Luau modules found in vendor; the vendor tree may not be synced."
+    },
+    "playbook": {
+      "title": "Teaching playbooks",
+      "hint": "Upstream zero-script teaching documents. Click a name to read.",
+      "copy": "Copy text",
+      "copied": "Copied",
+      "empty": "No playbooks found in vendor; the vendor tree may not be synced."
+    }
+  },
+  "errors": {
+    "PATH_REQUIRED": {
+      "message": "A directory path is required.",
+      "fix": "For example C:\\my-game\\src or /home/me/game/src."
+    },
+    "PATH_TRAVERSAL": {
+      "message": "Path rejected: parent directory references (..) are not allowed.",
+      "fix": "Provide an absolute path without ..; resource names must come from the list."
+    },
+    "PATH_INVALID": {
+      "message": "The path contains invalid characters.",
+      "fix": "Check the input and try again."
+    },
+    "PATH_TOO_LONG": {
+      "message": "The audit path exceeds 1024 characters.",
+      "fix": "Shorten the path and try again."
+    },
+    "INVALID_NAME": {
+      "message": "Invalid resource name.",
+      "fix": "Letters, digits, dots, underscores and dashes only, at most 64 characters."
+    },
+    "RESOURCE_NOT_FOUND": {
+      "message": "Vendored resource not found.",
+      "fix": "The file may be missing from the vendor sync; re-run the vendor sync."
+    },
+    "KIT_UNAVAILABLE": {
+      "message": "Python kit is not available: the host did not provide api.kit.call().",
+      "fix": "Install Python 3.9+, set pythonPath in the plugin settings, then reload the plugin."
+    },
+    "KIT_CALL_FAILED": {
+      "message": "The Python kit call failed.",
+      "fix": "Check the Python interpreter path and that vendor/zeroscript-free is complete."
+    },
+    "KIT_REPORTED_FAILURE": {
+      "message": "The Python kit reported a failure.",
+      "fix": "Read the stderr of that call in the plugin log."
+    },
+    "STATUS_UNAVAILABLE": {
+      "message": "The host did not provide api.status().",
+      "fix": "Confirm the plugin core loaded; the rest of the panel still works."
+    },
+    "BAD_JSON": {
+      "message": "The backend returned a non-JSON response.",
+      "fix": "Check the host log for errors from the zeroscript-free route."
+    },
+    "NETWORK": {
+      "message": "Cannot reach the panel API.",
+      "fix": "Confirm the DSH host is still running, then reload the page."
+    },
+    "COPY_FAILED": {
+      "message": "The browser refused the clipboard write.",
+      "fix": "Select the source manually and copy it."
+    },
+    "METHOD_NOT_ALLOWED": {
+      "message": "This endpoint does not accept that HTTP method.",
+      "fix": "The panel page uses GET; the audit uses POST."
+    },
+    "NOT_FOUND": {
+      "message": "Unknown panel path.",
+      "fix": "Open /zeroscript-free to use the panel."
+    },
+    "NO_WEB_SERVER": {
+      "message": "The host ctx did not provide webServer.register().",
+      "fix": "Confirm this DSH version exposes the webServer service."
+    },
+    "ROUTE_REGISTER_FAILED": {
+      "message": "Route registration failed.",
+      "fix": "The route may already be registered; restart the plugin or check for double loading."
+    }
+  }
+}

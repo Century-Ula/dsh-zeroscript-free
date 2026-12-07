@@ -1,0 +1,17 @@
+# dsh-zeroscript-free — DSH bundle layer
+#
+# Makes the package installable as a DSH profile bundle (`dsh.bundle.patch` in
+# package.json): the bundle manager adds the package to a profile's
+# dependencies, and the loader composes this insert before the user's own
+# cordis.patch.yml, so the plugin loads with its defaults.
+#
+# No config keys are declared on purpose. Everything the plugin needs (python
+# interpreter, vendor root, audit limits) has a working default in lib/index.js
+# and is discovered at runtime from vendor/VERSION.json, so a bundle install
+# never has to be edited to be correct.
+#
+# Users who add the plugin as a plain profile patch entry must NOT also enable
+# this bundle: two entries would register the zs_* tools twice.
+- insert:
+    - id: dsh-zeroscript-free
+      name: dsh-zeroscript-free

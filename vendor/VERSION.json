@@ -1,0 +1,37 @@
+{
+  "tag": "v1.9.2",
+  "asset": "ZeroScript-Free-v1.9.2.zip",
+  "sha256": "c8a3da7bdb2123626d4ce7c018a750c234b058263a47dbf4ff5dfd7ed129208a",
+  "bytes": 1506677,
+  "fetchedAt": "2026-11-28T18:53:16+08:00",
+  "root": "vendor/zeroscript-free",
+  "zipEntries": 90,
+  "fileCount": 61,
+  "excluded": [
+    {
+      "path": "zeroscript-extension/",
+      "type": "dir",
+      "files": 24
+    },
+    {
+      "path": "start.bat",
+      "type": "file"
+    },
+    {
+      "path": "start_app.bat",
+      "type": "file"
+    },
+    {
+      "path": "ZeroScript.vbs",
+      "type": "file"
+    },
+    {
+      "path": "MacOS_Start.command",
+      "type": "file"
+    },
+    {
+      "path": "assets/banner.png",
+      "type": "file"
+    }
+  ]
+}

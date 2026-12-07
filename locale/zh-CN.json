@@ -1,0 +1,135 @@
+{
+  "locale": "zh-CN",
+  "plugin": {
+    "name": "ZeroScript-Free",
+    "title": "ZeroScript-Free",
+    "subtitle": "60 门 Luau 静态审计 · 19 个可复用模块 · 17 个教学 playbook",
+    "sidebarLabel": "ZeroScript"
+  },
+  "panel": {
+    "title": "ZeroScript-Free",
+    "openInNewWindow": "在新窗口打开",
+    "refreshStatus": "刷新状态",
+    "loading": "加载中…",
+    "status": {
+      "python": "Python",
+      "ready": "就绪",
+      "notReady": "未就绪",
+      "unknown": "未知",
+      "vendor": "vendor",
+      "gates": "审计门",
+      "modules": "模块",
+      "playbooks": "playbook",
+      "bridgePort": "桥接端口",
+      "degradedPrefix": "降级："
+    },
+    "audit": {
+      "title": "Luau 审计",
+      "pathLabel": "审计目录路径",
+      "pathPlaceholder": "要审计的目录，例如 C:\\my-game\\src",
+      "submit": "开始审计",
+      "running": "审计中…",
+      "empty": "未发现问题。",
+      "verdict": "结论",
+      "columns": {
+        "gate": "门号",
+        "level": "级别",
+        "where": "文件:行",
+        "issue": "问题",
+        "advice": "建议"
+      },
+      "chips": {
+        "total": "问题",
+        "high": "high",
+        "medium": "medium",
+        "low": "low",
+        "gates": "门数",
+        "lines": "行数"
+      }
+    },
+    "modules": {
+      "title": "Luau 模块",
+      "hint": "可复用的 Luau 模块源码，点击名称展开，点击按钮复制。",
+      "copy": "复制源码",
+      "copied": "已复制",
+      "empty": "未在 vendor 目录中找到 Luau 模块；vendor 可能未同步。"
+    },
+    "playbook": {
+      "title": "教学 playbook",
+      "hint": "上游零脚本教学文档，点击名称展开阅读。",
+      "copy": "复制正文",
+      "copied": "已复制",
+      "empty": "未在 vendor 目录中找到 playbook；vendor 可能未同步。"
+    }
+  },
+  "errors": {
+    "PATH_REQUIRED": {
+      "message": "请填写要审计的目录路径。",
+      "fix": "例如 C:\\my-game\\src 或 /home/me/game/src。"
+    },
+    "PATH_TRAVERSAL": {
+      "message": "路径检查未通过：不允许上级目录引用（..）。",
+      "fix": "请提供不含 .. 的绝对路径；资源名只能从列表中选取。"
+    },
+    "PATH_INVALID": {
+      "message": "路径包含非法字符。",
+      "fix": "检查输入后重试。"
+    },
+    "PATH_TOO_LONG": {
+      "message": "审计路径超过 1024 字符。",
+      "fix": "缩短路径后重试。"
+    },
+    "INVALID_NAME": {
+      "message": "资源名不合法。",
+      "fix": "只允许字母、数字、点、下划线与短横线，且不超过 64 字符。"
+    },
+    "RESOURCE_NOT_FOUND": {
+      "message": "未找到该 vendor 资源。",
+      "fix": "该文件可能未随 vendor 同步，请重新执行 vendor 同步。"
+    },
+    "KIT_UNAVAILABLE": {
+      "message": "Python kit 未就绪：宿主未提供 api.kit.call()。",
+      "fix": "确认已安装 Python 3.9+ 并在插件设置中配置 pythonPath，然后重新加载插件。"
+    },
+    "KIT_CALL_FAILED": {
+      "message": "Python kit 调用失败。",
+      "fix": "检查 Python 解释器路径与 vendor/zeroscript-free 是否完整。"
+    },
+    "KIT_REPORTED_FAILURE": {
+      "message": "Python kit 返回失败。",
+      "fix": "查看插件日志中该次调用的 stderr 输出。"
+    },
+    "STATUS_UNAVAILABLE": {
+      "message": "宿主未提供 api.status()。",
+      "fix": "确认插件核心已装载；面板其余功能不受影响。"
+    },
+    "BAD_JSON": {
+      "message": "后端返回了非 JSON 响应。",
+      "fix": "检查宿主日志中 zeroscript-free 路由的错误。"
+    },
+    "NETWORK": {
+      "message": "无法连接面板接口。",
+      "fix": "确认 DSH 宿主仍在运行，然后刷新页面。"
+    },
+    "COPY_FAILED": {
+      "message": "浏览器拒绝了剪贴板写入。",
+      "fix": "手动选中源码后复制。"
+    },
+    "METHOD_NOT_ALLOWED": {
+      "message": "该接口不接受此 HTTP 方法。",
+      "fix": "面板页面用 GET，审计用 POST。"
+    },
+    "NOT_FOUND": {
+      "message": "未知的面板路径。",
+      "fix": "回到 /zeroscript-free 使用面板。"
+    },
+    "NO_WEB_SERVER": {
+      "message": "宿主 ctx 未提供 webServer.register()。",
+      "fix": "确认 DSH 版本支持 webServer 服务。"
+    },
+    "ROUTE_REGISTER_FAILED": {
+      "message": "路由注册失败。",
+      "fix": "该路由可能已被注册；重启插件或检查是否重复装载。"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+dsh-zeroscript-free — NOTICE
+============================
+
+This package redistributes, unmodified, code from the open-source project
+ZeroScript-Free. That code lives under vendor/zeroscript-free/ and is licensed
+under the GNU General Public License v3.0 (see ../LICENSE, which is a byte-for-byte
+copy of vendor/zeroscript-free/LICENSE).
+
+--------------------------------------------------------------------------
+1. UPSTREAM
+--------------------------------------------------------------------------
+
+  Project : ZeroScript-Free
+  Author  : sebattfg and contributors
+  Home    : https://github.com/sebattfg/ZeroScript-Free
+
+  Release : tag  v1.9.2
+  Asset   : ZeroScript-Free-v1.9.2.zip
+  SHA-256 : c8a3da7bdb2123626d4ce7c018a750c234b058263a47dbf4ff5dfd7ed129208a
+  Size    : 1,506,677 bytes (zip), 90 entries
+  Vendored: 61 files, extracted from the zip root into
+            vendor/zeroscript-free/
+
+  The tag, asset name, sha256, file count and the exclusion list below are
+  recorded machine-readably in vendor/VERSION.json, which is the single source
+  of truth for tools/sync-vendor.mjs. Re-syncing the vendor tree without
+  --force is a no-op when the tree already matches that manifest.
+
+--------------------------------------------------------------------------
+2. WHAT WAS EXCLUDED FROM THE UPSTREAM RELEASE
+--------------------------------------------------------------------------
+
+Nothing was excluded for licensing reasons. These entries were dropped because
+they are Windows/macOS launchers, a browser extension, or binary presentation
+assets that have no meaning inside a DeepSeek Harness plugin bundle:
+
+  zeroscript-extension/          (directory, 24 files — browser extension)
+  MacOS_Start.command            (launcher)
+  start.bat                      (launcher)
+  start_app.bat                  (launcher)
+  ZeroScript.vbs                 (launcher)
+  assets/banner.png              (binary artwork)
+
+Everything else from the upstream release ships as-is: app.py, app_ui/,
+assets/, bridge.py, config.json, intelligence_data/, launch_studio_mcp.py,
+luau_modules/ (19 .luau), skills/ (17 .md), skills_manager.py,
+zeroscript_kit/, README.md, CHANGELOG.md, LICENSE, .gitattributes, .gitignore.
+
+--------------------------------------------------------------------------
+3. MODIFICATIONS — WHAT THIS PACKAGE ADDS
+--------------------------------------------------------------------------
+
+This package is not a plain repack. On top of the unmodified vendor tree it
+adds a DeepSeek Harness adaptation layer. Those files are original work,
+licensed under the GNU GPL v3.0 or later, and are listed here in full:
+
+  lib/index.js          plugin entry; registers the zs_* tools and probes for
+                        the optional browser half of the plugin
+  lib/python.js         Python 3 interpreter discovery + guarded, time-limited
+                        child-process execution
+  lib/kit.js            runs python/zs_kit.py and parses its single-line JSON
+                        result from stdout
+  lib/panel.js          host route GET /zeroscript-free; self-contained HTML
+                        panel (inline CSS/JS, no CDN, no build step)
+  lib/client.js         browser half; sidebar + main-area slots (iframe shell)
+  python/zs_kit.py      the CLI adapter the plugin actually calls
+                        (gates / audit / modules / skills / presets / version /
+                        python)
+  tools/sync-vendor.mjs restores vendor/zeroscript-free from the official
+                        release zip and verifies the sha256 above
+  locale/*.json         zh-CN / en display strings
+  icon.svg              plugin icon
+  docs/*                DETAIL.md, INSTALL.md, preview.svg
+  tests/*               node --test suites for the adapter layer
+
+The vendor tree itself is NOT modified. If you find a difference between
+vendor/zeroscript-free/ and the upstream v1.9.2 zip, that is a bug: run
+  node tools/sync-vendor.mjs --force
+to restore it.
+
+See CHANGELOG.md for the adaptations listed per release, and docs/DETAIL.md
+§2.5 for the capability this package deliberately does NOT wire up
+(the Studio bridge on port 17613 and the optional Toolkit App on 17614).
+
+--------------------------------------------------------------------------
+4. LICENSE OF THIS PACKAGE
+--------------------------------------------------------------------------
+
+Because it distributes GPL-3.0 code, the package as a whole is distributed
+under the GNU General Public License v3.0 or later. The full text is in
+../LICENSE (and identically in vendor/zeroscript-free/LICENSE).
+
+  SPDX-License-Identifier: GPL-3.0-or-later
+
+There is NO WARRANTY, to the extent permitted by law.
