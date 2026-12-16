@@ -1,6 +1,6 @@
 {
   "name": "dsh-zeroscript-free",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "description": "ZeroScript Free inside DeepSeek Harness: the vendored 60-gate Luau static auditor, 19 starter Luau modules and 17 playbook skills as native zs_* tools, with no Roblox Studio dependency.",
   "license": "GPL-3.0-or-later",
   "repository": {

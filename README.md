@@ -1,4 +1,4 @@
-# dsh-ZeroScript-Free（1.0.0）
+# dsh-ZeroScript-Free（1.0.3）
 
 > 把 ZeroScript Free 的纯静态部分搬进 DSH：60 门 Luau 静态审计、19 个起步模块、17 本 playbook，全部以原生 `zs_*` 工具提供，且不依赖 Roblox Studio。
 

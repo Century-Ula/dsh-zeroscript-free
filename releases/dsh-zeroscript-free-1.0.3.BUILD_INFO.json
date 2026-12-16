@@ -1,0 +1,738 @@
+{
+  "schema": 2,
+  "name": "dsh-zeroscript-free",
+  "version": "1.0.3",
+  "archive": "dsh-zeroscript-free-1.0.3.zip",
+  "archiveBytes": 371790,
+  "archiveSha256": "d99980df2f4d716da15ebd0a785dcbe8b7f070f098821cbf90e0aedcf41193fb",
+  "archiveSha256File": "dsh-zeroscript-free-1.0.3.zip.sha256",
+  "builtAtUtc": "2026-12-16T06:43:32.082Z",
+  "sourceRoot": "dsh-zeroscript-free",
+  "tool": "packaging/release-tools.mjs",
+  "archiveRoot": "plugin directory root (no extra wrapper directory)",
+  "skippedManifestEntries": [],
+  "generated": [
+    "BUILD_INFO.json",
+    "DEPENDENCIES.md"
+  ],
+  "sourceFileCount": 94,
+  "entryCount": 96,
+  "redactedEntries": [
+    "lib/panel.js",
+    "lib/python.js",
+    "locale/en.json",
+    "locale/zh-CN.json",
+    "vendor/zeroscript-free/app_ui/index.html"
+  ],
+  "runtimeCoverage": {
+    "ok": true,
+    "plugin": "dsh-zeroscript-free",
+    "runtimeRefCount": 5,
+    "checked": [
+      {
+        "ref": "lib/index.js",
+        "pattern": false,
+        "present": true
+      },
+      {
+        "ref": "lib/client.js",
+        "pattern": false,
+        "present": true
+      },
+      {
+        "ref": "locale/zh-CN.json",
+        "pattern": false,
+        "present": true
+      },
+      {
+        "ref": "icon.svg",
+        "pattern": false,
+        "present": true
+      },
+      {
+        "ref": "cordis.patch.yml",
+        "pattern": false,
+        "present": true
+      }
+    ],
+    "missing": [],
+    "manifestGaps": [],
+    "archiveFileCount": 96,
+    "archivePaths": [
+      ".gitignore",
+      "BUILD_INFO.json",
+      "CHANGELOG.md",
+      "cordis.patch.yml",
+      "DEPENDENCIES.md",
+      "docs/DETAIL.md",
+      "docs/INSTALL.md",
+      "docs/preview.svg",
+      "docs/README.full.md",
+      "icon.svg",
+      "INTRODUCTION.en.md",
+      "INTRODUCTION.zh.md",
+      "lib/bridge.js",
+      "lib/client.js",
+      "lib/index.js",
+      "lib/kit.js",
+      "lib/panel.js",
+      "lib/python.js",
+      "lib/ws-client.js",
+      "LICENSE",
+      "locale/en.json",
+      "locale/zh-CN.json",
+      "NOTICE",
+      "package.json",
+      "python/zs_kit.py",
+      "README.en.md",
+      "README.md",
+      "tests/bridge.test.mjs",
+      "tests/fixture/bad.luau",
+      "tests/index.js",
+      "tests/kit.test.mjs",
+      "tests/panel.test.mjs",
+      "tests/tools.test.mjs",
+      "tools/sync-vendor.mjs",
+      "vendor/VERSION.json",
+      "vendor/zeroscript-free/.gitattributes",
+      "vendor/zeroscript-free/.gitignore",
+      "vendor/zeroscript-free/app_ui/app.js",
+      "vendor/zeroscript-free/app_ui/index.html",
+      "vendor/zeroscript-free/app_ui/styles.css",
+      "vendor/zeroscript-free/app.py",
+      "vendor/zeroscript-free/assets/banner.svg",
+      "vendor/zeroscript-free/assets/icon.png",
+      "vendor/zeroscript-free/bridge.py",
+      "vendor/zeroscript-free/CHANGELOG.md",
+      "vendor/zeroscript-free/config.json",
+      "vendor/zeroscript-free/intelligence_data/anti_slop.md",
+      "vendor/zeroscript-free/intelligence_data/api_seed.json",
+      "vendor/zeroscript-free/intelligence_data/recovery.json",
+      "vendor/zeroscript-free/intelligence_data/style_vocabulary.json",
+      "vendor/zeroscript-free/launch_studio_mcp.py",
+      "vendor/zeroscript-free/LICENSE",
+      "vendor/zeroscript-free/luau_modules/AttackWindow.luau",
+      "vendor/zeroscript-free/luau_modules/BoundedPool.luau",
+      "vendor/zeroscript-free/luau_modules/CleanupScope.luau",
+      "vendor/zeroscript-free/luau_modules/CriticalSpring.luau",
+      "vendor/zeroscript-free/luau_modules/Finite.luau",
+      "vendor/zeroscript-free/luau_modules/Formation.luau",
+      "vendor/zeroscript-free/luau_modules/HealthBinding.luau",
+      "vendor/zeroscript-free/luau_modules/MaterialBinding.luau",
+      "vendor/zeroscript-free/luau_modules/ModalTransition.luau",
+      "vendor/zeroscript-free/luau_modules/RequestEpoch.luau",
+      "vendor/zeroscript-free/luau_modules/RevisionGate.luau",
+      "vendor/zeroscript-free/luau_modules/RevisionTrade.luau",
+      "vendor/zeroscript-free/luau_modules/RigMap.luau",
+      "vendor/zeroscript-free/luau_modules/ScopedRay.luau",
+      "vendor/zeroscript-free/luau_modules/StableSelection.luau",
+      "vendor/zeroscript-free/luau_modules/StudioProbe.luau",
+      "vendor/zeroscript-free/luau_modules/TokenBucket.luau",
+      "vendor/zeroscript-free/luau_modules/ViewportFit.luau",
+      "vendor/zeroscript-free/luau_modules/WeightedChoice.luau",
+      "vendor/zeroscript-free/README.md",
+      "vendor/zeroscript-free/skills_manager.py",
+      "vendor/zeroscript-free/skills/animations-rigging-procedural.md",
+      "vendor/zeroscript-free/skills/building-architecture.md",
+      "vendor/zeroscript-free/skills/camera-movement-physics.md",
+      "vendor/zeroscript-free/skills/combat-vfx-gamefeel.md",
+      "vendor/zeroscript-free/skills/creatures-facial-state-machines.md",
+      "vendor/zeroscript-free/skills/cutscenes-cinematics.md",
+      "vendor/zeroscript-free/skills/economy-progression-loops.md",
+      "vendor/zeroscript-free/skills/game-recreation-1to1.md",
+      "vendor/zeroscript-free/skills/lighting-atmosphere-audio.md",
+      "vendor/zeroscript-free/skills/luau-architecture-networking.md",
+      "vendor/zeroscript-free/skills/maps-biomes-atmosphere.md",
+      "vendor/zeroscript-free/skills/npc-ai-pathfinding.md",
+      "vendor/zeroscript-free/skills/performance-optimization.md",
+      "vendor/zeroscript-free/skills/pets-quests-lobbies.md",
+      "vendor/zeroscript-free/skills/security-datastore-trading.md",
+      "vendor/zeroscript-free/skills/ui-craftsmanship.md",
+      "vendor/zeroscript-free/skills/ui-reference-accessibility.md",
+      "vendor/zeroscript-free/zeroscript_kit/__init__.py",
+      "vendor/zeroscript-free/zeroscript_kit/luau_audit.py",
+      "vendor/zeroscript-free/zeroscript_kit/luau_roblox.py",
+      "vendor/zeroscript-free/zeroscript_kit/luau_rules.py",
+      "vendor/zeroscript-free/zeroscript_kit/luau_semantic.py",
+      "vendor/zeroscript-free/zeroscript_kit/toolkit_data.py"
+    ]
+  },
+  "entries": [
+    {
+      "path": ".gitignore",
+      "bytes": 169,
+      "sha256": "f7ff6f49190d76fce896d3d7f4be330b033f0b28aa7b067ebd40660dab501772",
+      "method": 8
+    },
+    {
+      "path": "BUILD_INFO.json",
+      "bytes": 16723,
+      "sha256": "9375187cbd4e37e9d8406243f3147ee27c8acc36f158e93ab7771058b883c5d7",
+      "method": 8
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 5127,
+      "sha256": "2e92c4760aecee32a1eb6fce7d235e2c260f2e349e1d760542bfcafea913b0cc",
+      "method": 8
+    },
+    {
+      "path": "cordis.patch.yml",
+      "bytes": 819,
+      "sha256": "1c69f5cc7c8ad8ca8c4620d9f038ce41836d56afd8a70edb2338cc2e6dc83329",
+      "method": 8
+    },
+    {
+      "path": "DEPENDENCIES.md",
+      "bytes": 812,
+      "sha256": "65855d60b5d461bce8c99099be023aab3e33eba01cfb7b74d4d31a07b77823df",
+      "method": 8
+    },
+    {
+      "path": "docs/DETAIL.md",
+      "bytes": 12955,
+      "sha256": "36f7ccf179c0e94861c7b4e9e0beb437078558cbbed45c466892650bdf739c2d",
+      "method": 8
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "bytes": 8255,
+      "sha256": "13cadd204f5e6ab93e5873844f6ea9737a2606213bcbabc2ea0bccaa73503fa3",
+      "method": 8
+    },
+    {
+      "path": "docs/preview.svg",
+      "bytes": 6933,
+      "sha256": "33ac138f3d972cfecbe1fc66de83302c9f0171525e7fdf4a1bbaa3709a566947",
+      "method": 8
+    },
+    {
+      "path": "docs/README.full.md",
+      "bytes": 8241,
+      "sha256": "59b46eb433e59d0fd442503476c872e96a3ae96f64f02cbbb9ebb904a6bd5152",
+      "method": 8
+    },
+    {
+      "path": "icon.svg",
+      "bytes": 1054,
+      "sha256": "c84ef8e09c1e80d352921c151a8d0c470670e11fb1332e6b3062318f45d1bd11",
+      "method": 8
+    },
+    {
+      "path": "INTRODUCTION.en.md",
+      "bytes": 1973,
+      "sha256": "20c9ade568eea1c576663e5fec87c558603c365b0de2c0e66f7058402b727ba1",
+      "method": 8
+    },
+    {
+      "path": "INTRODUCTION.zh.md",
+      "bytes": 1796,
+      "sha256": "8cd6fc3d94fd8d608b89ae1356c8d192b6dba493ceaa84dc84105f777865506f",
+      "method": 8
+    },
+    {
+      "path": "lib/bridge.js",
+      "bytes": 23594,
+      "sha256": "a9b6650c89645034d0b9d14c0776f87f266c71e55f2cfd262c11494456d93292",
+      "method": 8
+    },
+    {
+      "path": "lib/client.js",
+      "bytes": 8081,
+      "sha256": "98a78391700d034345c020f4878c849b4cba19f8475142c5d8686a930d9f83ac",
+      "method": 8
+    },
+    {
+      "path": "lib/index.js",
+      "bytes": 19525,
+      "sha256": "9e7cb7b299d6e0aa22b47bc99ba98fd228a059e71d00ed87ce57a4488c6f31b5",
+      "method": 8
+    },
+    {
+      "path": "lib/kit.js",
+      "bytes": 7525,
+      "sha256": "56d465fae4809dd03a33c9b40d3bdf3fb6e9f740fdb9d5301d872ed6f44ebed7",
+      "method": 8
+    },
+    {
+      "path": "lib/panel.js",
+      "bytes": 54683,
+      "sha256": "5f8eb2ce9c740fc405c72ab4ec88ce5fae96f1e37a21bdafe3ce71b28c7826d3",
+      "method": 8
+    },
+    {
+      "path": "lib/python.js",
+      "bytes": 9148,
+      "sha256": "3e435a14947cc8d41de02368d0026a4ccc7493be9460c70db5b31b4db7f24516",
+      "method": 8
+    },
+    {
+      "path": "lib/ws-client.js",
+      "bytes": 16554,
+      "sha256": "fe719a2ff01c8e322fa650dc5a95a38c7cbd76f65cc74bd971c229a6ff6dba37",
+      "method": 8
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "method": 8
+    },
+    {
+      "path": "locale/en.json",
+      "bytes": 4695,
+      "sha256": "8a694545ba2171d3a82f6f5f8b4a38354cf41e8c1f593791a989ea6262301c94",
+      "method": 8
+    },
+    {
+      "path": "locale/zh-CN.json",
+      "bytes": 4591,
+      "sha256": "27853798a9350abbd71dcdb1d7c8c85b0a4f17e9b67a8acf092393535747c4e5",
+      "method": 8
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 4683,
+      "sha256": "91168a389bb75b6b9094eb2cf4085132ed6a5bc75ef34a932c6aed7810aee0e9",
+      "method": 8
+    },
+    {
+      "path": "package.json",
+      "bytes": 1324,
+      "sha256": "f8d59c012e30bb301ae202b1a0467a9d294219c411a300bf6e5e81d3d2d51844",
+      "method": 8
+    },
+    {
+      "path": "python/zs_kit.py",
+      "bytes": 14084,
+      "sha256": "6d65be6b7c89926de9c3ea6f3f02995cf12cb3c77492f2fc07fa46df34504491",
+      "method": 8
+    },
+    {
+      "path": "README.en.md",
+      "bytes": 8407,
+      "sha256": "f9f28837b4c14e444e98a03068221f295e3f366f24cc8a320782a48c2b94925d",
+      "method": 8
+    },
+    {
+      "path": "README.md",
+      "bytes": 3629,
+      "sha256": "1861ca6f091ea0fb37b989bb73efec4cd970cf1e66ceee606293267bef7d0fe3",
+      "method": 8
+    },
+    {
+      "path": "tests/bridge.test.mjs",
+      "bytes": 19166,
+      "sha256": "f192d8383d96eb9e4faa542437ccde8861cfa2f065c5131e2bf92b16e3d887d1",
+      "method": 8
+    },
+    {
+      "path": "tests/fixture/bad.luau",
+      "bytes": 1311,
+      "sha256": "97128ea9241c5f273a92311d2eafe4a228829f5919a23c3ce0620f2739ba7e25",
+      "method": 8
+    },
+    {
+      "path": "tests/index.js",
+      "bytes": 1387,
+      "sha256": "4b81b9e2f14149286af37af68dcc8d5c287f763b547e0de8176766a5b3cf4463",
+      "method": 8
+    },
+    {
+      "path": "tests/kit.test.mjs",
+      "bytes": 11402,
+      "sha256": "c81b71c5eccfed4095410722f9717a055dfeee51f1f2c05718ec7438d3ca6766",
+      "method": 8
+    },
+    {
+      "path": "tests/panel.test.mjs",
+      "bytes": 22489,
+      "sha256": "86bd9259654768a8a0ec6fc1787162d64959ca1adca35d42cb2c699c6e6cb8dc",
+      "method": 8
+    },
+    {
+      "path": "tests/tools.test.mjs",
+      "bytes": 15839,
+      "sha256": "83b99bd1b6aca73e479b3b59076a0c0fde3ff9663dd851835c2bf7d68394d371",
+      "method": 8
+    },
+    {
+      "path": "tools/sync-vendor.mjs",
+      "bytes": 21760,
+      "sha256": "9fe6c21a90a9d990fa0bcace7a0470c42e2e4d5dfceb34ce93f7aaa9dcca97bd",
+      "method": 8
+    },
+    {
+      "path": "vendor/VERSION.json",
+      "bytes": 725,
+      "sha256": "f4e795d794911af5b4b11574e5705d2472e2bab4e971a2faa34570af89068ae9",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/.gitattributes",
+      "bytes": 244,
+      "sha256": "a4b507d1e06c6c631dd3795afa53296d85e83be26c11d02ed83f15a747bccb32",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/.gitignore",
+      "bytes": 281,
+      "sha256": "1f65d68d959f6704e75bd197c2b5089ddb2942572522acd4429e93bf99156d84",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/app_ui/app.js",
+      "bytes": 76111,
+      "sha256": "9eebaf7e812396d0fc3d5be89026d6d9b2d712e699d71afe1bc120e799146752",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/app_ui/index.html",
+      "bytes": 60595,
+      "sha256": "b32122368ce1c587e1b16ab75474b5d592356c9d7e6a278bd7096439de720e5d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/app_ui/styles.css",
+      "bytes": 56998,
+      "sha256": "fa006b026e6f9499c23411fed749696612b4ded44cfa5c097f9857358cda31e5",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/app.py",
+      "bytes": 34360,
+      "sha256": "c30cc75367be506d2c1c9964708fd737cc1d5ce2b415485eaf9928c14ef86cec",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/assets/banner.svg",
+      "bytes": 2981,
+      "sha256": "c77458be501097fe49ae3c7ed91cdefed0f3878e7c615d6144f14607ed367c5f",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/assets/icon.png",
+      "bytes": 5000,
+      "sha256": "08b4f4b16be0a6d8f858c5824cb04512af05e6f7128588f8c0cfbe23668b9517",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/bridge.py",
+      "bytes": 123416,
+      "sha256": "a03dbc4f522974f9c109dc882186426b3069e3df6ed9ff0886ae69cda2dbc5fb",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/CHANGELOG.md",
+      "bytes": 55304,
+      "sha256": "fdf8253c95cfa3932ed660473b06a4057338c97dc0fdeb8c57dac1f937e9e305",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/config.json",
+      "bytes": 112,
+      "sha256": "fee8d0b89fe1bc4d7b6ba5c6c19d7585265b035b655c906e1f70a7c9d008d332",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/intelligence_data/anti_slop.md",
+      "bytes": 1552,
+      "sha256": "2c28cb6fa1226c87ec9dc4fc06f0c88467092a5ad5e98d3550a500fef365a3e5",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/intelligence_data/api_seed.json",
+      "bytes": 5317,
+      "sha256": "688154b30047c59fe73163186324a1d1563871235b9a4d0a885ed6ef92d9a991",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/intelligence_data/recovery.json",
+      "bytes": 4110,
+      "sha256": "c194cc5fe1fa98a80aaa7bff87603c1d54181f006c1fd399968d4bda5415ae03",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/intelligence_data/style_vocabulary.json",
+      "bytes": 15025,
+      "sha256": "defab7092b74eb797f817d876dad24c65c5d8b237feda4dea802694fe99682ad",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/launch_studio_mcp.py",
+      "bytes": 6516,
+      "sha256": "f50e87645a714cac146a2212eb3a0cc2c950aa4ffe46f902c5abe7e8b27d9ce1",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/LICENSE",
+      "bytes": 35823,
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/AttackWindow.luau",
+      "bytes": 971,
+      "sha256": "747c8e3c403fcfed1157fa4ddaeb1dc5dd53dbab4d7871f865c2f155f2362059",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/BoundedPool.luau",
+      "bytes": 1181,
+      "sha256": "a330ca75369fdb295ff97089427d68e2bccd9c78df4e55e0c6c23de6ed34246d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/CleanupScope.luau",
+      "bytes": 763,
+      "sha256": "8ef386538daa042671936d0db4fef4ffd46184d6641f2196221d46d12112530a",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/CriticalSpring.luau",
+      "bytes": 887,
+      "sha256": "6c8805baa3d08d24fafa3cea18e16d05fba4790550d968cfa16e4d82c1ec2c1e",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/Finite.luau",
+      "bytes": 1024,
+      "sha256": "01a0bbf2bf32a3146928686c9c1b6a447a9d4c9e50067735b76e0bb56259f842",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/Formation.luau",
+      "bytes": 742,
+      "sha256": "3ce1a63765edd7c321b0a0d439f0cfaed380ad137e42e3a47217dca77eac02bd",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/HealthBinding.luau",
+      "bytes": 1629,
+      "sha256": "1653b57104901e09d5a7ebcdf2475dc1b9c9dbcfade0f528c4861396fffe7fe5",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/MaterialBinding.luau",
+      "bytes": 779,
+      "sha256": "95f8a64fdd49f798bc22dbd9e4aa545e68c199ac2805fc0a1f817d3b98cbd827",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/ModalTransition.luau",
+      "bytes": 1491,
+      "sha256": "b8d12d85434a394dacf08567b4b71861f19ac2a369efdb16ea64c4f14e60d41e",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/RequestEpoch.luau",
+      "bytes": 666,
+      "sha256": "9d08bd8df510cad61e924014814e428b45f715228d4b0bedf071bee6ed07daca",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/RevisionGate.luau",
+      "bytes": 965,
+      "sha256": "d5e5d07a3292c32c4fff33559ee3d246da50979cd572e8522ef40b86e93eeb2a",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/RevisionTrade.luau",
+      "bytes": 1624,
+      "sha256": "6a76bcf3a75d282e1f6b37a5cc2b77f34dfdb665d1635baa8ddd4ef4f5656e9a",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/RigMap.luau",
+      "bytes": 977,
+      "sha256": "c8ce1c5ea0ad26db3e606174d5adf1920f53ca82b454c934c8f16c1f019da83f",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/ScopedRay.luau",
+      "bytes": 604,
+      "sha256": "adb6f2df647fdbca5e99d11bfe51da7e18ad8e011d7d0624d645d209d96f626f",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/StableSelection.luau",
+      "bytes": 497,
+      "sha256": "c063ffbe2309a23c8b27c9e1bc8971dcafbf9ac7460b1ff621789d256c680ccc",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/StudioProbe.luau",
+      "bytes": 2834,
+      "sha256": "f3ea8e7468a7e0e5817164f03baccefb968973393881ab558d2bb1fc0d36f47a",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/TokenBucket.luau",
+      "bytes": 1193,
+      "sha256": "f3f331de395058cd520f6ee9992e68f68bb206027d447589c2db7da55ed2cd69",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/ViewportFit.luau",
+      "bytes": 1600,
+      "sha256": "3a3eefc93fb8d69989c1d7cef5a6bfe17e9f7f21a068eb627cd1f7cf40db75f5",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/luau_modules/WeightedChoice.luau",
+      "bytes": 586,
+      "sha256": "f5cc627985dc494abb940c54ae9acab8de0ed203fbb170e1eb1b9b389cd2003c",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/README.md",
+      "bytes": 16029,
+      "sha256": "f1b9979ff0f74ff458fd6702d016a3701ed1ec83515b1a191fc91fbfb10f9b2d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills_manager.py",
+      "bytes": 27635,
+      "sha256": "72bb948c6415b8a80bd287d9c51cdfdfebd957e6f7ea9b63344f3fd154ff7e60",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/animations-rigging-procedural.md",
+      "bytes": 5742,
+      "sha256": "7f61aa5a3b7afb32a3f32610624721612b69799b69f46eaf63fe78369284998a",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/building-architecture.md",
+      "bytes": 5968,
+      "sha256": "1fa3b608979c20673aaf8b22e393104cbd2a87224d8843aecebd4cc3016bc593",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/camera-movement-physics.md",
+      "bytes": 2725,
+      "sha256": "91ef177f7453609c3bf78551480d518b23a377f9ccce31424aed93d2ed8e4d06",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/combat-vfx-gamefeel.md",
+      "bytes": 4448,
+      "sha256": "c9dc6239a6ddc9bd11a4221c77ba796ebaef7abd1b29150eecd2da66eca9338d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/creatures-facial-state-machines.md",
+      "bytes": 3329,
+      "sha256": "0861316ddc6a49a341b67e45f89a5d7dd5c1f57e24078108c48cc94a28d5b2e7",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/cutscenes-cinematics.md",
+      "bytes": 5968,
+      "sha256": "e0057b1264bfbc29b88d0ca396bc29cb62ba6e9ff8ba22a99fff7f488ede7a66",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/economy-progression-loops.md",
+      "bytes": 3271,
+      "sha256": "3f0626a46290cdcc6b91c5ef5a19d5114a62713ebde49dcba9b33e5cb1fdb361",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/game-recreation-1to1.md",
+      "bytes": 4045,
+      "sha256": "30f6ca4c75e92937e127dd253e5c7b3e3d9cd8e2188f3ba636e592f6b9206327",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/lighting-atmosphere-audio.md",
+      "bytes": 3703,
+      "sha256": "ff8f88020e4fa86d88ee1d3e36ff0bbf92c9ac94f93cb703983e2ef25dbb085c",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/luau-architecture-networking.md",
+      "bytes": 4008,
+      "sha256": "d07ba786b0235fd74eebdec6a3027b962e73ea16a69ca33fce53de7b5c29e16d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/maps-biomes-atmosphere.md",
+      "bytes": 2715,
+      "sha256": "eba453841d536af9b3289979a7d37109683d676f353d226f9d28ec78b6bb25ec",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/npc-ai-pathfinding.md",
+      "bytes": 3612,
+      "sha256": "ca659612b15a837dcc3465c370c84e455761dcee32082a8543d6d2ec68230959",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/performance-optimization.md",
+      "bytes": 3856,
+      "sha256": "3cbfe2c5e2a713faa8fa9d3fbde5e48a61a815adcae157f62c8c198becd8e4ce",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/pets-quests-lobbies.md",
+      "bytes": 3217,
+      "sha256": "586a23b43dc6479945c9f2b80950f7951ca6ae2ca33cb16d6f9de81a810160cd",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/security-datastore-trading.md",
+      "bytes": 3984,
+      "sha256": "d77159e9588cb2c9ccf0b7df51bc8b0c594abd35472667ca99d35910e5872fbf",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/ui-craftsmanship.md",
+      "bytes": 6367,
+      "sha256": "10e0051c82b145b9d933b50e0a92d369f36b376b1d3fa816f0042ee4f72bd7ab",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/skills/ui-reference-accessibility.md",
+      "bytes": 3366,
+      "sha256": "fa0ae2a5f8dab8c49b1f0a5e41cf3a9622b01d8108599f5574aac051a1fb8da9",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/__init__.py",
+      "bytes": 790,
+      "sha256": "3fdde67e474ab825d9e550163a723a6e4e9903fc9c1287c759df90f92c8b6444",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/luau_audit.py",
+      "bytes": 9678,
+      "sha256": "d8aaa32a36315c4a8e0bf737fb3c065d4cd9b9901c763184bc500b3532da9975",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/luau_roblox.py",
+      "bytes": 17681,
+      "sha256": "81ad4db546403ad8fd4c936c809dfab62a72ba0ce389138038076ae863951d1d",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/luau_rules.py",
+      "bytes": 17754,
+      "sha256": "122604a071ed3c788111e4d222520889a7cdd8eba580b7310ae7a8c4cb67b1d6",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/luau_semantic.py",
+      "bytes": 16146,
+      "sha256": "ccbafaec7e79408d43a8ff3fe804f9d9811d28d60573a8c17a6aabd4db0c7673",
+      "method": 8
+    },
+    {
+      "path": "vendor/zeroscript-free/zeroscript_kit/toolkit_data.py",
+      "bytes": 22261,
+      "sha256": "af4500a7d98aefa2d3f3c573105b14b2d24c3e8282e188bb1ec51ec464dcf9f6",
+      "method": 8
+    }
+  ]
+}

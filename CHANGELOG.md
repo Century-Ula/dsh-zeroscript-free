@@ -6,6 +6,11 @@
 格式参照 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.0.3] — 2026-12-16
+
+- 发布维护：升级版本并补充发布日志与可分发发布包；静态审计功能与上游 vendor 逻辑不变。
+- English: Release maintenance: version bump, release notes and a complete distributable archive; static-audit behavior and vendored upstream logic unchanged.
+
 ## [1.0.0] — 2026-11-28
 
 首版。把 **ZeroScript-Free v1.9.2** 的纯静态部分（Luau 审计 + 模块库 + 教学文档）
