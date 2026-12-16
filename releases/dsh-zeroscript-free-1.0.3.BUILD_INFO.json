@@ -4,9 +4,9 @@
   "version": "1.0.3",
   "archive": "dsh-zeroscript-free-1.0.3.zip",
   "archiveBytes": 371790,
-  "archiveSha256": "d99980df2f4d716da15ebd0a785dcbe8b7f070f098821cbf90e0aedcf41193fb",
+  "archiveSha256": "233b3d4df6bbb2ec35a5a8383a7995d52bce4eaa35bbe19316ee34e176128925",
   "archiveSha256File": "dsh-zeroscript-free-1.0.3.zip.sha256",
-  "builtAtUtc": "2026-12-16T06:43:32.082Z",
+  "builtAtUtc": "2026-12-16T06:56:19.677Z",
   "sourceRoot": "dsh-zeroscript-free",
   "tool": "packaging/release-tools.mjs",
   "archiveRoot": "plugin directory root (no extra wrapper directory)",
@@ -167,7 +167,7 @@
     {
       "path": "BUILD_INFO.json",
       "bytes": 16723,
-      "sha256": "9375187cbd4e37e9d8406243f3147ee27c8acc36f158e93ab7771058b883c5d7",
+      "sha256": "854d20792b3ff552fde10dc452bff0eff638b20c0bc0c7323310cbaf7aaf6e80",
       "method": 8
     },
     {
